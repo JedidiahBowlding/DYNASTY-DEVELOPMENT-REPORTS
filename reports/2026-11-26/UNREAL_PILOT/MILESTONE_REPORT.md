@@ -48,6 +48,10 @@ A second private render tested added upper-thigh ease and direct binding of the 
 
 A replacement skeletal button-down followed the shoulders and arms. Transferring skin weights from the likeness body to the trousers removed the visible knee and thigh clipping in the inspected front samples. Unreal captured standing, descending, seated and rising poses with the same chair fixture. The final candidate still has a dark collar gap, visible toe clipping, and a waistband that needs refinement. These are sampled poses. The owner clarified that the current wardrobe preview looks good. This candidate will be used for the full motion test. The prior face candidate and motion assets remain available. Continuous animation, chair contact measurements, and visual approval remain pending.
 
+**Continuous wardrobe review**
+
+Unreal rendered a paired front and locked side view. The private review export is 1080 by 720 at 24 fps, with 96 frames and a successful full decode. The original evaluated motion sat and held. The review reverses the rendered descent for the return to standing, which exercises garment deformation but does not validate stand-up acting. A second editor run did not evaluate the pose. Inspection of selected exported frames showed the crown and earrings separating during the transition, with collar and shoe fit issues still present. Seat and floor contact were not measured. The candidate stays in the pilot.
+
 ## Security and privacy
 
 SANITIZATION PASS. Private character files and reference images remain private.
