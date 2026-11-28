@@ -52,6 +52,10 @@ A replacement skeletal button-down followed the shoulders and arms. Transferring
 
 Unreal rendered a paired front and locked side view. The private review export is 1080 by 720 at 24 fps, with 96 frames and a successful full decode. The original evaluated motion sat and held. The review reverses the rendered descent for the return to standing, which exercises garment deformation but does not validate stand-up acting. A second editor run did not evaluate the pose. Inspection of selected exported frames showed the crown and earrings separating during the transition, with collar and shoe fit issues still present. Seat and floor contact were not measured. The candidate stays in the pilot.
 
+**Hair and earring attachment retest**
+
+The revised Unreal test updated the crown and earrings against the evaluated head pose before each capture. The paired export fully decoded at 1080 by 720, 24 fps, and 96 frames. Inspected side frames show the crown and earrings following the head during the descent, seated hold, and return. The return still reverses the descent for fitting purposes. Footwear, collar and chair contact remain open.
+
 ## Security and privacy
 
 SANITIZATION PASS. Private character files and reference images remain private.
