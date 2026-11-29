@@ -60,6 +60,10 @@ The revised Unreal test updated the crown and earrings against the evaluated hea
 
 The chair action was copied to the likeness skeleton and rendered from locked front and side views. The four-second, 96-frame export at 24 fps decoded completely. The pelvis returned to its starting height as the forward rise played. A shoe fit adjustment reduced visible toe clipping in the inspected frames. The collar opening remains visible. The seat surface height and body landmarks were logged, but these do not certify shoe or seat mesh contact. The clip remains private for review.
 
+**Wardrobe colorways**
+
+Five material pairings rendered on the same shirt and trousers under matched lighting and framing. The private sheet is ready for color selection. This was a neutral-pose material comparison. Animated validation remains pending.
+
 ## Security and privacy
 
 SANITIZATION PASS. Private character files and reference images remain private.
