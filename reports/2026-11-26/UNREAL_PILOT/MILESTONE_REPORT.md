@@ -72,6 +72,10 @@ The existing season cast references were used to create local editable MetaHuman
 
 All 19 local candidates loaded body and face skeletal meshes. None was initially eligible for cinematic assembly. Approved processing for one lead actor completed the rig and texture prerequisites. Unreal then failed to compile two facial Control Rigs and saved no assembled actor Blueprint. The rigged character reopened in a fresh session and exported both skeletal meshes and rig data. A local dialogue solve exported a 1.77-second facial animation against the recovered mesh. Combined body and facial playback on an assembled actor remains unverified. The cast is not cleared for shooting.
 
+**Sequencer shooting test**
+
+The lead actor's exported body and face meshes were placed on separate editable animation tracks. Two Movie Render Queue jobs each rendered 48 frames at 24 fps and both private exports fully decoded. Peak sampled GPU memory was 8,863 MiB. The torso pose changed. The inspected frames showed little mouth movement, including after testing the existing facial post-process. The exported meshes displayed diagnostic materials. A saved sequence and valid export did not satisfy shooting acceptance.
+
 ## Security and privacy
 
 SANITIZATION PASS. Private character files and reference images remain private.
