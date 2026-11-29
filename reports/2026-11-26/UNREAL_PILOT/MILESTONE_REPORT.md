@@ -84,6 +84,10 @@ The split meshes shared the same head and neck joint positions at rest. A combin
 
 A private 48-frame Unreal render tested a shared torso and head motion with a jaw track derived from the actual dialogue solve. The full-chain variant visibly misplaced the face. The reduced version improved head placement and showed small jaw and head changes. Diagnostic materials and the upper-neck transition still limit visual acceptance. The jaw-only mapping does not verify full lip articulation. The test decoded successfully, and the rig remains outside production.
 
+**Cast rig recovery**
+
+The lead actor's generated Blueprint and baked meshes were recovered after the assembly diagnostics. The first assembled-actor playback did not produce a usable close-up. A separate Sequencer test using the baked meshes, fitted preview clothing, and groom rendered visible mouth and eyelid movement with a standing body track. Forty-eight frames decoded at 24 fps. This is close-up evidence, and full-body movement and owner visual approval remain pending. Authorized rig and texture preparation began for the remaining cast, with results tracked independently from shooting acceptance.
+
 ## Security and privacy
 
 SANITIZATION PASS. Private character files and reference images remain private.
