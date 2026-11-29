@@ -86,7 +86,7 @@ A private 48-frame Unreal render tested a shared torso and head motion with a ja
 
 **Cast rig recovery**
 
-The lead actor's generated Blueprint and baked meshes were recovered after the assembly diagnostics. The first assembled-actor playback did not produce a usable close-up. A separate Sequencer test using the baked meshes, fitted preview clothing, and groom rendered visible mouth and eyelid movement with a standing body track. Forty-eight frames decoded at 24 fps. This is close-up evidence, and full-body movement and owner visual approval remain pending. Authorized rig and texture preparation began for the remaining cast, with results tracked independently from shooting acceptance.
+The lead actor's generated Blueprint and baked meshes were recovered after the assembly diagnostics. The first assembled-actor playback did not produce a usable close-up. A separate Sequencer test using the baked meshes, fitted preview clothing, and groom rendered visible mouth and eyelid movement with a standing body track. Forty-eight frames decoded at 24 fps. This is close-up evidence, and full-body movement and owner visual approval remain pending. A second actor reproduced visible dialogue and eyelid animation after a collar alignment check. Both private clips decoded all 48 frames. At the reporting checkpoint, 12 of 18 additional candidates had completed rig and texture preparation. A bounded local assembly and render queue is running, with visual review and shooting acceptance tracked separately.
 
 ## Security and privacy
 
