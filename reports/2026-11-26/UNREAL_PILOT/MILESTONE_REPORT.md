@@ -68,6 +68,10 @@ Five material pairings rendered on the same shirt and trousers under matched lig
 
 The existing season cast references were used to create local editable MetaHuman candidates for 18 additional characters. The refined pass produced 54 front, three-quarter, and close-up renders. All candidate files and corresponding reference checksums were verified. Private comparison sheets exposed mismatches in face shape, skin, hair, and age cues. Three candidates received an additional alternate-base pass after comparison. The preview garments use character-specific colors and still need fitted costumes. Owner likeness approval, assembled rig tests, and performance validation remain open.
 
+**Cast shooting rig check**
+
+All 19 local candidates loaded body and face skeletal meshes. None was initially eligible for cinematic assembly. Approved processing for one lead actor completed the rig and texture prerequisites. Unreal then failed to compile two facial Control Rigs and saved no assembled actor Blueprint. The rigged character reopened in a fresh session and exported both skeletal meshes and rig data. A local dialogue solve exported a 1.77-second facial animation against the recovered mesh. Combined body and facial playback on an assembled actor remains unverified. The cast is not cleared for shooting.
+
 ## Security and privacy
 
 SANITIZATION PASS. Private character files and reference images remain private.
