@@ -76,6 +76,10 @@ All 19 local candidates loaded body and face skeletal meshes. None was initially
 
 The lead actor's exported body and face meshes were placed on separate editable animation tracks. Two Movie Render Queue jobs each rendered 48 frames at 24 fps and both private exports fully decoded. Peak sampled GPU memory was 8,863 MiB. The torso pose changed. The inspected frames showed little mouth movement, including after testing the existing facial post-process. The exported meshes displayed diagnostic materials. A saved sequence and valid export did not satisfy shooting acceptance.
 
+**Head and neck alignment check**
+
+The split meshes shared the same head and neck joint positions at rest. A combined mesh rendered with a continuous neck in the inspected frames. It lacks the jaw joint used for facial animation, so this is body-only evidence. The combined preview decoded all 48 frames. A full facial rig with continuous neck deformation remains a release blocker.
+
 ## Security and privacy
 
 SANITIZATION PASS. Private character files and reference images remain private.
