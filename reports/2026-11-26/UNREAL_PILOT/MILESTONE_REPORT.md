@@ -80,6 +80,10 @@ The lead actor's exported body and face meshes were placed on separate editable 
 
 The split meshes shared the same head and neck joint positions at rest. A combined mesh rendered with a continuous neck in the inspected frames. It lacks the jaw joint used for facial animation, so this is body-only evidence. The combined preview decoded all 48 frames. A full facial rig with continuous neck deformation remains a release blocker.
 
+**Shared head pose and dialogue test**
+
+A private 48-frame Unreal render tested a shared torso and head motion with a jaw track derived from the actual dialogue solve. The full-chain variant visibly misplaced the face. The reduced version improved head placement and showed small jaw and head changes. Diagnostic materials and the upper-neck transition still limit visual acceptance. The jaw-only mapping does not verify full lip articulation. The test decoded successfully, and the rig remains outside production.
+
 ## Security and privacy
 
 SANITIZATION PASS. Private character files and reference images remain private.
