@@ -64,6 +64,10 @@ The chair action was copied to the likeness skeleton and rendered from locked fr
 
 Five material pairings rendered on the same shirt and trousers under matched lighting and framing. The private sheet is ready for color selection. This was a neutral-pose material comparison. Animated validation remains pending.
 
+**Season cast likeness pass**
+
+The existing season cast references were used to create local editable MetaHuman candidates for 18 additional characters. The refined pass produced 54 front, three-quarter, and close-up renders. All candidate files and corresponding reference checksums were verified. Private comparison sheets exposed mismatches in face shape, skin, hair, and age cues. Three candidates received an additional alternate-base pass after comparison. The preview garments use character-specific colors and still need fitted costumes. Owner likeness approval, assembled rig tests, and performance validation remain open.
+
 ## Security and privacy
 
 SANITIZATION PASS. Private character files and reference images remain private.
