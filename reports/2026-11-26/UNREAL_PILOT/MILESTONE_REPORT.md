@@ -88,6 +88,10 @@ A private 48-frame Unreal render tested a shared torso and head motion with a ja
 
 The lead actor's generated Blueprint and baked meshes were recovered after the assembly diagnostics. The first assembled-actor playback did not produce a usable close-up. A separate Sequencer test using the baked meshes, fitted preview clothing, and groom rendered visible mouth and eyelid movement with a standing body track. Forty-eight frames decoded at 24 fps. This is close-up evidence, and full-body movement and owner visual approval remain pending. A second actor reproduced visible dialogue and eyelid animation after a collar alignment check. Both private clips decoded all 48 frames. At the reporting checkpoint, 12 of 18 additional candidates had completed rig and texture preparation. A bounded local assembly and render queue is running, with visual review and shooting acceptance tracked separately.
 
+**Neck alignment retest**
+
+Owner review flagged the neck alignment on a lead actor. A new three-quarter take kept the head at the rig origin and lowered only the preview garment. The 48-frame export decoded successfully. Facial motion persisted, but the collar still crowds the neck and a sleeve edge shows a fit defect. The take remains open for correction.
+
 ## Security and privacy
 
 SANITIZATION PASS. Private character files and reference images remain private.
