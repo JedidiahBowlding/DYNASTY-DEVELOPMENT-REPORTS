@@ -1,5 +1,7 @@
 # Current status
 
+Eight new motion cases rendered. The measured actors failed planted-foot contact on both surfaces. The prose-only director remained below target. [Performance report](../reports/2026-12-11/FINAL_PERFORMANCE/MILESTONE_REPORT.md).
+
 A new private 27.5-second conversation rendered from a generated screenplay. A controlled sequence recovery reopened the saved timeline and stage. [Hybrid director report](../reports/2026-12-11/HYBRID_DIRECTOR/MILESTONE_REPORT.md).
 
 The revised 26.58-second conversation adds listener cuts and independent facial cues with identical dialogue audio. The global lighting trial is mixed and owner approval is pending. [Acting report](../reports/2026-12-11/UNREAL_ACTING/MILESTONE_REPORT.md).

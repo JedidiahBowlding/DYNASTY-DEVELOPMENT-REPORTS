@@ -1,5 +1,7 @@
 # Open blockers
 
+Preserve the structured director candidate while resolving free-form restriction extraction. Walking, turning, garment motion and separate actor approvals remain open.
+
 Unconstrained creative requirement preservation is not fully measured. Motion and garment certification and separate actor approvals remain open.
 
 Dialogue planning reliability remains below target. The acting preview adds two listener views but still needs directing, fill lighting, motion, garment testing and visual acceptance.

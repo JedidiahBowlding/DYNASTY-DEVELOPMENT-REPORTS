@@ -1,5 +1,7 @@
 # Test history
 
+2026-12-11 performance session. 218 backend tests and 43 subtests passed, followed by 36 targeted tests. Eight new motion cases decoded. Two prose-only runs each admitted zero plans. Sealed sequence recovery passed after unexpected termination during playback.
+
 2026-12-11 hybrid session. 216 backend tests and 43 subtests passed. Thirty structured-constraint benchmark requests passed. The 660-frame preview decoded and the sealed sequence and stage reopened after injected shutdown.
 
 2026-12-11 acting session: 215 backend tests and 43 subtests passed. The revised 638-frame conversation passed full decode and dialogue waveform equality. The 9B benchmark passed 7 of 30 requests. One controlled live Unreal capture recovery reopened both recorded skeletal takes.
