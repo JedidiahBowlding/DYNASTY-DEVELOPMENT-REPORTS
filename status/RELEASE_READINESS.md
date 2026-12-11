@@ -1,5 +1,7 @@
 # Release readiness
 
+Milestone A remains NO-GO. The render retry timed out and stance and wardrobe gates remain open.
+
 Milestone A remains NO-GO. Held guided requests cannot start production.
 
 Milestone A remains NO-GO. The guided workspace cannot execute production. Stock actor contacts improved, and penetration and full motion certification remain open.

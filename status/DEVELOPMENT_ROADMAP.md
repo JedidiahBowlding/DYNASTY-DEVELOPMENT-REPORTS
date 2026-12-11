@@ -1,5 +1,7 @@
 # Development roadmap
 
+Use frozen stance samples to evaluate per-foot corrections before releasing guided production.
+
 Next are rendered contact and wardrobe verification, dedicated movement transitions and then a guided short.
 
 Retain the structured director and guided interface. Foot penetration, start and stop transitions, wardrobe fit and owner review remain ahead of a replacement short.
