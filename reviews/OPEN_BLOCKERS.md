@@ -1,5 +1,7 @@
 # Open blockers
 
+The short preview still shows lip seams and uneven lighting. Directed listener acting, contact validation, garment tests and live skeletal crash recovery are outstanding.
+
 | Severity | Problem | Impact | Planned Correction |
 |---|---|---|---|
 | Release blocker | No disposable clean Windows installation | Installer validation unavailable | Test installer and first render on a clean Windows target |

@@ -1,5 +1,7 @@
 # Development roadmap
 
+The short Unreal conversation preview achieved verified export and dialogue placement. Next are rendered listener acting, independent lip closure review, and the remaining motion, wardrobe and recovery tests before the longer cinematic.
+
 Windows integration is the last code milestone verified by the recorded automated execution. Blender, Audio2Face and ChatDev have separate historical local evidence as labeled below.
 
 | Component | State | Evidence and known limitation | Next acceptance criterion | Readiness |
