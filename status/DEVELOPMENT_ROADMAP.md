@@ -1,5 +1,7 @@
 # Development roadmap
 
+The hybrid director passed the structured-constraint suite. The new preview and sequence recovery provide technical evidence. Matched motion, garment and separate owner reviews remain the next gates.
+
 The director now checks structured creative requirements. The matched 9B benchmark failed the acceptance target. Next are reserved-capacity model trials, targeted lighting and a second original conversation.
 
 The short Unreal conversation preview achieved verified export and dialogue placement. Next are rendered listener acting, independent lip closure review, and the remaining motion, wardrobe and recovery tests before the longer cinematic.

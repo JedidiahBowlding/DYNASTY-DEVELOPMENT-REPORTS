@@ -1,5 +1,7 @@
 # Release readiness
 
+Milestone A remains NO-GO. Sequence recovery passed one controlled test. The new conversation leaves acting, body contact, wardrobe and owner acceptance open.
+
 Milestone A remains NO-GO. The revised preview decoded successfully and retained exact dialogue audio. Visual approval, motion and wardrobe remain open.
 
 Milestone A remains NO-GO. Frame completeness and audio placement were verified in a short preview. Physical lip closure, listener acting, locomotion, wardrobe stability, full-sequence recovery and owner approval remain open.

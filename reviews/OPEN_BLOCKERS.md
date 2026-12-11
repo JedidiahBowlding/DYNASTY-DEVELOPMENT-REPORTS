@@ -1,5 +1,7 @@
 # Open blockers
 
+Unconstrained creative requirement preservation is not fully measured. Motion and garment certification and separate actor approvals remain open.
+
 Dialogue planning reliability remains below target. The acting preview adds two listener views but still needs directing, fill lighting, motion, garment testing and visual acceptance.
 
 The short preview still shows lip seams and uneven lighting. Directed listener acting, contact validation, garment tests and full-sequence crash recovery are outstanding.
