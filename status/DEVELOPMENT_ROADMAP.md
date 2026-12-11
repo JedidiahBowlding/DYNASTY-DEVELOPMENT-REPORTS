@@ -1,5 +1,7 @@
 # Development roadmap
 
+Validate collision correction outside stance independently of planted-foot stability before production.
+
 Use frozen stance samples to evaluate per-foot corrections before releasing guided production.
 
 Next are rendered contact and wardrobe verification, dedicated movement transitions and then a guided short.

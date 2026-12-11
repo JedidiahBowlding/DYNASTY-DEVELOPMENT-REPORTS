@@ -1,5 +1,7 @@
 # Open blockers
 
+Isaiah needs per-foot collision correction as well as stance stability. New render evidence requires safe workstation capacity.
+
 Isaiah remains above the level stance limit on matched samples. New visual evidence is deferred by render capacity.
 
 Isaiah still exceeds the level stance target. Render availability, transition evidence and wardrobe remain open.

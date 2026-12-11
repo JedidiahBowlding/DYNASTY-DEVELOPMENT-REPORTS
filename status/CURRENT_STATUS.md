@@ -1,5 +1,7 @@
 # Current status
 
+Per-foot replay isolated floor penetration both inside and outside inferred stance. [Blocker analysis](../reports/2026-12-11/PRODUCTION_BLOCKERS/MILESTONE_REPORT.md).
+
 Held requests and blockers are visible. [Fixed-support review](../reports/2026-12-11/FIXED_SUPPORT_REVIEW/MILESTONE_REPORT.md).
 
 Guided plans now persist and accept held private authorization. [Targeted performance report](../reports/2026-12-11/TARGETED_PERFORMANCE/MILESTONE_REPORT.md).
