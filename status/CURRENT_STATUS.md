@@ -1,5 +1,7 @@
 # Current status
 
+The revised 26.58-second conversation adds listener cuts and independent facial cues with identical dialogue audio. The global lighting trial is mixed and owner approval is pending. [Acting report](../reports/2026-12-11/UNREAL_ACTING/MILESTONE_REPORT.md).
+
 A 26.58-second Unreal technical preview rendered both recurring actors speaking six new lines. Facial acting and owner approval remain open. [Conversation report](../reports/2026-12-11/UNREAL_CONVERSATION/MILESTONE_REPORT.md).
 
 Phase 24 began seated garment fitting. The first trial reduced chair penetration but failed clearance and strain checks. Production **NO-GO**.

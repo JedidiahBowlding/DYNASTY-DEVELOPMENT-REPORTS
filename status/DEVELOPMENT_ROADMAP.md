@@ -1,5 +1,7 @@
 # Development roadmap
 
+The director now checks structured creative requirements. The matched 9B benchmark failed the acceptance target. Next are reserved-capacity model trials, targeted lighting and a second original conversation.
+
 The short Unreal conversation preview achieved verified export and dialogue placement. Next are rendered listener acting, independent lip closure review, and the remaining motion, wardrobe and recovery tests before the longer cinematic.
 
 Windows integration is the last code milestone verified by the recorded automated execution. Blender, Audio2Face and ChatDev have separate historical local evidence as labeled below.

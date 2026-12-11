@@ -1,5 +1,7 @@
 # Test history
 
+2026-12-11 acting session: 215 backend tests and 43 subtests passed. The revised 638-frame conversation passed full decode and dialogue waveform equality. The 9B benchmark passed 7 of 30 requests. One controlled live Unreal capture recovery reopened both recorded skeletal takes.
+
 2026-12-11: 212 backend tests and 43 subtests passed. The 638-frame Unreal preview decoded in full at 24 fps with synchronized audio placement; visuals remain unapproved.
 
 The integration results were verified against local execution logs for b5555c44d5006c988782dc4318f2eab6af36cde3. The subsequent policy-only revision did not rerun those suites. Historical hardware evidence is separate.

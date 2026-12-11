@@ -1,6 +1,8 @@
 # Open blockers
 
-The short preview still shows lip seams and uneven lighting. Directed listener acting, contact validation, garment tests and live skeletal crash recovery are outstanding.
+Dialogue planning reliability remains below target. The acting preview adds two listener views but still needs directing, fill lighting, motion, garment testing and visual acceptance.
+
+The short preview still shows lip seams and uneven lighting. Directed listener acting, contact validation, garment tests and full-sequence crash recovery are outstanding.
 
 | Severity | Problem | Impact | Planned Correction |
 |---|---|---|---|
