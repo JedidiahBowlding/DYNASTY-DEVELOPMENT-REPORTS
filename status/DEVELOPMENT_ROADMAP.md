@@ -1,5 +1,7 @@
 # Development roadmap
 
+Next are rendered contact and wardrobe verification, dedicated movement transitions and then a guided short.
+
 Retain the structured director and guided interface. Foot penetration, start and stop transitions, wardrobe fit and owner review remain ahead of a replacement short.
 
 Free-form extraction, walking-speed retargeting, and wardrobe motion remain the immediate priorities. Active-playback sequence recovery passed a controlled test.

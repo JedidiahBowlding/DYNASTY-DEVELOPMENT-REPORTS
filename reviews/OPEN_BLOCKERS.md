@@ -1,5 +1,7 @@
 # Open blockers
 
+Isaiah still exceeds the level stance target. Render availability, transition evidence and wardrobe remain open.
+
 Isaiah retains floor penetration and excessive level peak drift. Both actors still need independent contact review and full transition and wardrobe certification.
 
 Preserve the structured director candidate while resolving free-form restriction extraction. Walking, turning, garment motion and separate actor approvals remain open.

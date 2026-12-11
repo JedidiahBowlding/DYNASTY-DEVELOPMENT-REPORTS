@@ -1,5 +1,7 @@
 # Current status
 
+Guided plans now persist and accept held private authorization. [Targeted performance report](../reports/2026-12-11/TARGETED_PERFORMANCE/MILESTONE_REPORT.md).
+
 Guided cinematic planning and local dialogue drafting are available for review. Matching forward clips and correcting the slope sign reduced contact drift. [Guided locomotion report](../reports/2026-12-11/GUIDED_LOCOMOTION/MILESTONE_REPORT.md).
 
 Eight new motion cases rendered. The measured actors failed planted-foot contact on both surfaces. The prose-only director remained below target. [Performance report](../reports/2026-12-11/FINAL_PERFORMANCE/MILESTONE_REPORT.md).
