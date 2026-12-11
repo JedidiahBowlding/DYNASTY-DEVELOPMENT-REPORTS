@@ -1,5 +1,7 @@
 # Development roadmap
 
+Retain the structured director and guided interface. Foot penetration, start and stop transitions, wardrobe fit and owner review remain ahead of a replacement short.
+
 Free-form extraction, walking-speed retargeting, and wardrobe motion remain the immediate priorities. Active-playback sequence recovery passed a controlled test.
 
 The hybrid director passed the structured-constraint suite. The new preview and sequence recovery provide technical evidence. Matched motion, garment and separate owner reviews remain the next gates.

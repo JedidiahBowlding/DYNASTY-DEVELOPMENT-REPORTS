@@ -1,5 +1,7 @@
 # Release readiness
 
+Milestone A remains NO-GO. The guided workspace cannot execute production. Stock actor contacts improved, and penetration and full motion certification remain open.
+
 Milestone A remains NO-GO. New locomotion evidence exceeds the 2 cm limit, and neither free-form director run admitted a plan.
 
 Milestone A remains NO-GO. Sequence recovery passed one controlled test. The new conversation leaves acting, body contact, wardrobe and owner acceptance open.

@@ -1,5 +1,7 @@
 # Current status
 
+Guided cinematic planning and local dialogue drafting are available for review. Matching forward clips and correcting the slope sign reduced contact drift. [Guided locomotion report](../reports/2026-12-11/GUIDED_LOCOMOTION/MILESTONE_REPORT.md).
+
 Eight new motion cases rendered. The measured actors failed planted-foot contact on both surfaces. The prose-only director remained below target. [Performance report](../reports/2026-12-11/FINAL_PERFORMANCE/MILESTONE_REPORT.md).
 
 A new private 27.5-second conversation rendered from a generated screenplay. A controlled sequence recovery reopened the saved timeline and stage. [Hybrid director report](../reports/2026-12-11/HYBRID_DIRECTOR/MILESTONE_REPORT.md).
